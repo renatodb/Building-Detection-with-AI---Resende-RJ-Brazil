@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "resende_edificacoes",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -44.452710459183699, -22.464588647959182 ], [ -44.453396045918396, -22.466095344387753 ], [ -44.451275510204106, -22.466653380102041 ], [ -44.450908801020432, -22.465585140306121 ], [ -44.452710459183699, -22.464588647959182 ] ] ] } }
+]
+}
